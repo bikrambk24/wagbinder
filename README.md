@@ -1,2 +1,2 @@
-# Pawfolio
-Support and privacy pages for the Pawfolio iPhone app.
+# Wagbinder
+Support and privacy pages for the Wagbinder iPhone app.
